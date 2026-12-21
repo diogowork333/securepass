@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Verificador educacional de segurança de senhas">
+    <title>SecurePass | Segurança de Senhas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <span class="logo">🛡️</span>
+
+        <h1>SecurePass</h1>
+        <p class="subtitulo">Verificador de segurança de senhas</p>
+
+        <label for="senha">Digite uma senha fictícia:</label>
+
+        <input
+            type="password"
+            id="senha"
+            placeholder="Digite uma senha"
+            autocomplete="off"
+            spellcheck="false"
+        >
+
+        <button id="mostrarSenha">Mostrar senha</button>
+
+        <div class="barra">
+            <div id="forca"></div>
+        </div>
+
+        <p id="resultado" aria-live="polite">Aguardando senha...</p>
+        <p id="contador">Caracteres: 0</p>
+        <p id="aviso" aria-live="polite"></p>
+
+        <h2>Critérios de avaliação</h2>
+
+        <ul>
+            <li id="comprimento">Mínimo de 12 caracteres</li>
+            <li id="maiuscula">Letra maiúscula</li>
+            <li id="minuscula">Letra minúscula</li>
+            <li id="numero">Número</li>
+            <li id="especial">Caractere especial</li>
+        </ul>
+
+        <button id="limpar">Limpar senha</button>
+
+        <section class="dicas">
+            <h2>Dicas de segurança</h2>
+            <p>Utilize senhas longas e únicas.</p>
+            <p>Evite informações pessoais e padrões previsíveis.</p>
+            <p>Utilize autenticação de dois fatores.</p>
+            <p>Considere utilizar um gerenciador de senhas.</p>
+        </section>
+
+        <footer>
+            <p>Projeto educacional de cibersegurança.</p>
+            <p>A análise é realizada localmente, sem envio ou armazenamento de senhas pela aplicação.</p>
+            <p>Atender aos critérios não garante uma senha segura.</p>
+            <p>Desenvolvido por Diogo Cella.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
